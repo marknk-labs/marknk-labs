@@ -1,16 +1,46 @@
-## Hi there 👋
+# Hey, I'm Mark! 👋
 
-<!--
-**marknk-labs/marknk-labs** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Aspiring Data Scientist | Python Developer | Data Enthusiast
 
-Here are some ideas to get you started:
+I'm a Data Science and Applied Statistics student at the Co-operative University of Kenya, passionate about turning raw data into meaningful insights and building practical solutions with Python.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm currently developing my skills in data analysis, statistical modelling, machine learning, and data visualization through hands-on projects.
+
+## 🚀 Featured Project
+
+### Kenya Data Intelligence System
+
+An end-to-end Python data science project focused on analysing synthetic Kenyan retail sales data.
+
+What it includes:
+- Data generation, cleaning and validation
+- Exploratory Data Analysis (EDA)
+- Statistical analysis and hypothesis testing
+- Machine learning and model comparison
+- Revenue prediction
+- Interactive Streamlit dashboard
+
+🔗 [View Project on GitHub](https://github.com/marknk-labs/Kenya-Data-Intelligence-System)
+
+## 🛠️ Technologies & Tools
+
+- Programming: Python
+- Data Analysis: Pandas, NumPy
+- Visualization: Matplotlib, Seaborn
+- Machine Learning: Scikit-learn
+- Dashboard Development: Streamlit
+- Tools: Git, GitHub, VS Code, Jupyter Notebook
+
+## 📚 Currently Learning
+
+- Advanced Python programming
+- Statistical modelling
+- Machine learning
+- SQL and NoSQL databases
+- Data visualization and storytelling
+
+## 🤝 Let's Connect
+
+- GitHub: [@marknk-labs](https://github.com/marknk-labs)
+
+---
